@@ -5,7 +5,7 @@ The subfolder "Citations" includes the acknowledgement of assistance and coversh
 
 The subfolder "data" contains the raw data collected from the trials as well as the organizing excel sheet to process the data.
 
-The write up is a pdf located in the general file alongside this readme text. It includes relevant output and accompanying analysis. All screenshots and other visuals must be reproducible from your R codebase.
+The SE375 Write Up is a pdf located in the general file alongside this readme text.
 
 The link to our project presentation video is the following (recording access has been shared with christine.krueger@westpoint.edu): 
 
